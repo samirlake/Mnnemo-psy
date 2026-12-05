@@ -1,0 +1,6 @@
+{
+  "name": "Mnémos — Atelier de Mémoire de Travail",
+  "description": "Jeu cognitif interactif dédié à l'évaluation et à l'entraînement de la mémoire de travail et des fonctions exécutives (Double N-Back, Empan Corsi inversé, Empan sous interférence).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
